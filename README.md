@@ -116,3 +116,11 @@ By combining exploratory data analysis, statistical techniques, data visualizati
 ---
 
 **Project developed as part of the CODTECH Data Analytics Internship.**
+
+
+## Internship Details
+
+- **Organization:** CODTECH
+- **Intern ID:** CIS1288
+- **Project:** Customer Demographics Study
+- **Domain:** Data Analytics
